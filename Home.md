@@ -1,0 +1,3 @@
+The **Hagenberg LaTeX Thesis Template** is a modern LaTeX template for university theses (bachelor, master or diploma programs). Pre-configured templates for English and German are available, easy to use even for LaTeX beginners, compatible with LaTeX distributions for Windows, Mac OS and Linux.
+
+The document itself serves as a compact introduction for creating a bachelor's, master's or diploma thesis using LaTeX. This wiki extends the contents of the document with additional examples.
