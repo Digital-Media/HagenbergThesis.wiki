@@ -1,9 +1,9 @@
 # Bibliography
 
-[Introduction](bibliography)
+* [Introduction](bibliography)
 
 ## BibLaTeX Entry Types
 
-[@book](@book)
+* [@book](@book)
 
 # Math Typesetting
