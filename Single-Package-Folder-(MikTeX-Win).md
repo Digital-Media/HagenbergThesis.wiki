@@ -17,7 +17,7 @@ If the 'HagenbergThesis' LaTeX package is used for multiple documents in differe
 5. To later update from remote (without recovering the deleted files):
 	`git pull`
 
-NOTE: Never push this repo!
-
-5.  Run MikTeX -> Maintainance (Admin) -> MikTeX Settings (Admin) -> Roots
+6.  Run MikTeX -> Maintainance (Admin) -> MikTeX Settings (Admin) -> Roots
 			Add.. `C:\localtexmf`
+
+**NOTE:** Never push this repo!
