@@ -20,4 +20,4 @@ For example, write `$\mathrm{foo}( )$` and **not** just `$foo( )$`.
 
 * Never make **forward references** to equations that appear later in the text. If you still think you need one, the equation is probably in the wrong place.
 
-* The HagenbergThesis package uses the `amsmath` package(s), which add many convenient constructs for typesetting mathematics. See [here](http://www.tug.org/teTeX/tetex-texmfdist/doc/latex/amsmath/amsldoc.pdf) for details.
+* HagenbergThesis uses the `amsmath` package(s), which add many convenient constructs for typesetting mathematics. See [here](http://www.tug.org/teTeX/tetex-texmfdist/doc/latex/amsmath/amsldoc.pdf) for details.
