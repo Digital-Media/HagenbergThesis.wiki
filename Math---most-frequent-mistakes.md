@@ -4,6 +4,6 @@ these capabilities to produce unprofessional and/or odd-looking results. Here is
 frequent issues related to math typesetting:
 
 * If you use a mathematical symbol in the main text, ALWAYS typeset in in _math mode_, i.e.,
-don't refer to a variable x but use $x$ instead!
+don't refer to a variable `x` but use `$x$` instead!
  
 * asd
