@@ -7,3 +7,5 @@
 * [@book](@book)
 
 # Math Typesetting
+
+# LaTeX Installation
