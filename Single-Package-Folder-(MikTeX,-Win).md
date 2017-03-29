@@ -39,6 +39,7 @@ by performing these steps:
 	`git pull`
 
 2. Run MikTeX -> Maintainance (Admin) -> MikTeX Settings (Admin) -> General
+
 	Refresh FNDB
 
 That's it.
