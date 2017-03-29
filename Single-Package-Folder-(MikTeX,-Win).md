@@ -34,7 +34,7 @@ folder.
 Whenever appropriate, you may update the local installation to the current release
 by performing these steps:
 
-1. Update from remote (without recovering the deleted files) simply do:
+1. To update (without recovering the deleted files) simply do:
 
 	`git pull`
 
