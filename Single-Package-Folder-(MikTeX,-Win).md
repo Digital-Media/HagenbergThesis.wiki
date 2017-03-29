@@ -11,7 +11,7 @@ If the **HagenbergThesis** LaTeX package is used for _multiple_ documents in dif
 
  	`git clone --branch master --depth 1 https://github.com/Digital-Media/HagenbergThesis.git hagenberg`
 
-3. In folder `hagenberg`: manually **delete** everything **except**
+3. In folder `hagenberg`: manually **delete** everything **except** the files
 
 	`.git`, `*.cls`, `*.sty`
 
