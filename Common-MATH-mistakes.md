@@ -3,7 +3,7 @@ and it is easy to create beautiful math elements in no time. Conversely, it is a
 these capabilities to produce unprofessional and/or odd-looking results. Here is a list of the most 
 commonly observed mistakes related to math typesetting:
 
-* If you use a mathematical symbol in the main text, **always** typeset in in **math mode**, i.e.,
+* If you use a mathematical symbol in the main text, **always** put it in **math mode**, i.e.,
 don't refer to a variable `x` but use `$x$` instead!
 
 * Remember that **all mathematical elements are part of the text**, including all displayed equations! 
