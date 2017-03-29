@@ -18,6 +18,8 @@ use single-letter symbols if possible!
 * If **multi-letter names** cannot be avoided, use `\mathit{...}` or `\mathrm{...}` to group them.
 For example, write `$\mathrm{foo}( )$` and **not** just `$foo( )$`.
 
+* When naming things, try to adhere to common rules. For example, `i,j,k,...` are typically associated with integer quantities (counting variables), while `x,y,...` are typically used for continuous (real) values.
+
 * Never make **forward references** to equations that appear later in the text. If you still think you need one, the equation is probably in the wrong place.
 
 * HagenbergThesis uses the `amsmath` package(s), which add many convenient constructs for typesetting mathematics. See [here](http://www.tug.org/teTeX/tetex-texmfdist/doc/latex/amsmath/amsldoc.pdf) for details.
