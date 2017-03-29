@@ -6,18 +6,23 @@ If the 'HagenbergThesis' LaTeX package is used for multiple documents in differe
 1. Create a new folder `c:\localtexmf\tex\latex\`
 
 2. Inside this folder, clone the HagenbergThesis git repository:
+
 	`git clone --branch master --depth 1 https://github.com/Digital-Media/HagenbergThesis.git hagenberg`
 
 3. In folder `hagenberg\`: manually delete everything except
+
 	`.git`, `*.cls`, `*.sty`
 
-4. Commit (do not push) these changes locally:
+4. Commit (**do not push**) these changes locally:
+
 	`git commit`
 	
 5. To later update from remote (without recovering the deleted files):
+
 	`git pull`
 
 6.  Run MikTeX -> Maintainance (Admin) -> MikTeX Settings (Admin) -> Roots
-			Add.. `C:\localtexmf`
+
+	Add.. `C:\localtexmf`
 
 **NOTE:** Never push this repo!
