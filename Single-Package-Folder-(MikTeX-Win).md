@@ -9,15 +9,15 @@ If the 'HagenbergThesis' LaTeX package is used for multiple documents in differe
 
 	`git clone --branch master --depth 1 https://github.com/Digital-Media/HagenbergThesis.git hagenberg`
 
-3. In folder `hagenberg\`: manually **delete** everything **except**
+3. In folder `hagenberg`: manually **delete** everything **except**
 
 	`.git`, `*.cls`, `*.sty`
 
-4. Commit (**do not push**) these changes locally:
+4. Commit (**never push**) these changes locally:
 
 	`git commit`
 	
-5. To later update from remote (without recovering the deleted files):
+5. To later update from remote (without recovering the deleted files) simply do:
 
 	`git pull`
 
