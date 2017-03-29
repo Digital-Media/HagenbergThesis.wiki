@@ -25,7 +25,15 @@ If the 'HagenbergThesis' LaTeX package is used for multiple documents in differe
 
 ### Updating the local repo:
 
-1. To later update from remote (without recovering the deleted files) simply do:
+Whenever appropriate, you may update the local installation to the current release
+by performing these steps:
+
+1. Update from remote (without recovering the deleted files) simply do:
 
 	`git pull`
 
+2. Run MikTeX -> Maintainance (Admin) -> MikTeX Settings (Admin) -> General
+
+        Refresh FNDB
+
+That's it.
