@@ -8,7 +8,7 @@
 
 ## Math Typesetting
 
-* [Most common MATH mistakes](Most-common-MATH-mistakes)
+* [Common MATH mistakes](Common-MATH-mistakes)
 
 ## Misc
 
