@@ -6,10 +6,13 @@ frequent issues related to math typesetting:
 * If you use a mathematical symbol in the main text, **always** typeset in in **math mode**, i.e.,
 don't refer to a variable `x` but use `$x$` instead!
  
-* Do not use `*` as the product (multiply) operator! Use `\cdot` instead.
+* Do **not** use `*` as the product (multiply) operator &ndash; use `\cdot` instead!
 
 * **Avoid long names** for variables, constants and functions (as used in program code) &ndash; 
 use single-letter symbols if possible!
+
+* If multi-letter names cannot be avoided, use `\mathit{...}` or `\mathrm{...}` to group them.
+For example, write `$\mathrm{foo}( )$` and **not** just `$foo( )$`.
 
 * Remember that **all mathematical elements are part of the text**, including all displayed equations! 
 That is, equations are part of a sentence and punctuation marks (commas, full stops) must be placed appropriately inside
