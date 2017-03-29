@@ -15,7 +15,7 @@ appropriately (i.e., inside the equation) if necessary.
 * **Avoid long names** for variables, constants and functions (as used in program code) &ndash; 
 use single-letter symbols if possible!
 
-* If multi-letter names cannot be avoided, use `\mathit{...}` or `\mathrm{...}` to group them.
+* If **multi-letter names** cannot be avoided, use `\mathit{...}` or `\mathrm{...}` to group them.
 For example, write `$\mathrm{foo}( )$` and **not** just `$foo( )$`.
 
 * Never make **forward references** to equations that appear later in the text. If you still think you need one, the equation is probably in the wrong place.
