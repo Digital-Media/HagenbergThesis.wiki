@@ -5,7 +5,7 @@ If the **HagenbergThesis** LaTeX package is used for _multiple_ documents in dif
 **Prerequisites:** MikTeX and GIT must be installed.
 
 ### Instructions:
-1. Create a new folder `c:\localtexmf\tex\latex\`
+1. Create a new folder, e.g., `c:\localtexmf\tex\latex\`.
 
 2. Inside this folder, clone the HagenbergThesis git repository to a new folder `hagenberg`:
 
