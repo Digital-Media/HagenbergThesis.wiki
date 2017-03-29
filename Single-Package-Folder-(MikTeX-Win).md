@@ -1,3 +1,23 @@
 If the 'HagenbergThesis' LaTeX package is used for multiple documents in different folders, it is cumbersome to keep them synchronized with the current repository version. This page describes how to install and maintain a SINGLE copy of the required Hagenberg style and class files in a central location on your machine. **Note** that the following instructions only apply to MikTeX and Windows, but it should be straightforward to implement in other LaTeX/OS environments.
 
 **Prerequisites:** MikTeX and GIT must be installed.
+
+**Instructions:**
+1. Create a new folder `c:\localtexmf\tex\latex\`
+
+2. Inside this folder, clone the HagenbergThesis git repository:
+	`git clone --branch master --depth 1 https://github.com/Digital-Media/HagenbergThesis.git hagenberg`
+
+3. In folder `hagenberg\`: manually delete everything except
+	`.git`, `*.cls`, `*.sty`
+
+4. Commit (do not push) these changes locally:
+	`git commit`
+	
+5. To later update from remote (without recovering the deleted files):
+	`git pull`
+
+NOTE: Never push this repo!
+
+5.  Run MikTeX -> Maintainance (Admin) -> MikTeX Settings (Admin) -> Roots
+			Add.. `C:\localtexmf`
