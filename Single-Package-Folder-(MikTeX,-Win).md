@@ -2,7 +2,7 @@ If the 'HagenbergThesis' LaTeX package is used for multiple documents in differe
 
 **Prerequisites:** MikTeX and GIT must be installed.
 
-###Instructions:
+### Instructions:
 1. Create a new folder `c:\localtexmf\tex\latex\`
 
 2. Inside this folder, clone the HagenbergThesis git repository to a new folder `hagenberg`:
@@ -23,7 +23,7 @@ If the 'HagenbergThesis' LaTeX package is used for multiple documents in differe
 
 	Add.. `C:\localtexmf`
 
-###Updating the local repo
+### Updating the local repo:
 
 1. To later update from remote (without recovering the deleted files) simply do:
 
