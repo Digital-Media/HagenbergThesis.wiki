@@ -21,8 +21,9 @@ If the 'HagenbergThesis' LaTeX package is used for multiple documents in differe
 
 	`git pull`
 
+    **NOTE:** Never push this repo!
+
 6.  Run MikTeX -> Maintainance (Admin) -> MikTeX Settings (Admin) -> Roots
 
 	Add.. `C:\localtexmf`
 
-**NOTE:** Never push this repo!
