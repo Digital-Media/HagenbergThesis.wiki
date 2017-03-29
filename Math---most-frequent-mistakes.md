@@ -7,8 +7,8 @@ commonly observed issues related to math typesetting:
 don't refer to a variable `x` but use `$x$` instead!
 
 * Remember that **all mathematical elements are part of the text**, including all displayed equations! 
-That is, equations are part of a sentence and punctuation marks (commas, full stops) must be placed appropriately inside
-equation if necessary.
+That is, equations are part of a sentence and punctuation marks (commas, full stops) must be placed 
+appropriately inside equations if necessary.
  
 * Do **not** use `*` as the product (multiply) operator &ndash; use `\cdot` instead!
 
@@ -19,3 +19,5 @@ use single-letter symbols if possible!
 For example, write `$\mathrm{foo}( )$` and **not** just `$foo( )$`.
 
 * Never make **forward references** to equations that appear later in the text. If you still think you need one, the equation is probably in the wrong place.
+
+* The HagenbergThesis package uses the `amsmath` package(s), which add many convenient constructs for typesetting mathematics. See [here](http://www.tug.org/teTeX/tetex-texmfdist/doc/latex/amsmath/amsldoc.pdf) for details.
