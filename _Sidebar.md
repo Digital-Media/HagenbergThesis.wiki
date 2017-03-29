@@ -10,4 +10,4 @@
 
 ## LaTeX Installation
 
-* [Using-a-Single-Package-Folder-(MikTeX).](Using-a-Single-Package-Folder-(MikTeX).md)
+* [Using-a-Single-Package-Folder-(MikTeX).](Using-a-Single-Package-Folder-(MikTeX))
