@@ -21,7 +21,7 @@ If the **HagenbergThesis** LaTeX package is used for _multiple_ documents in dif
 	
 **NOTE:** Never push this repo!
 
-6.  Run MikTeX &rarr; Maintainance (Admin) &rarr; MikTeX Settings (Admin) &rarr; Roots &rarr; Add.. `C:\localtexmf`
+6. Notify MikTeX about the new package location by running MikTeX &rarr; Maintenance (Admin) &rarr; MikTeX Settings (Admin) &rarr; Roots &rarr; Add.. `C:\localtexmf`
 
 In your local document folders, you can now delete all `*.cls`, `*.sty` files that are part of the
 HagenbergThesis package. LaTeX will search for the required class and style files in the `localtexmf`
@@ -36,7 +36,7 @@ by performing these steps:
 
 	`git pull`
 
-2. Run MikTeX &rarr; Maintainance (Admin) &rarr; MikTeX Settings (Admin) &rarr; General
+2. Run MikTeX &rarr; Maintenance (Admin) &rarr; MikTeX Settings (Admin) &rarr; General
 
 	`Refresh FNDB`
 
