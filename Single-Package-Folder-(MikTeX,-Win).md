@@ -19,9 +19,9 @@ If the **HagenbergThesis** LaTeX package is used for _multiple_ documents in dif
 
 	`git commit`
 	
-**NOTE:** Never push this repo!
+	**NOTE:** Never push this repo!
 
-6. Notify MikTeX about the new package location by running 
+5. Notify MikTeX about the new package location by running 
 
 	MikTeX &rarr; Maintenance (Admin) &rarr; MikTeX Settings (Admin) &rarr; Roots &rarr; Add.. `C:\localtexmf`
 
@@ -42,4 +42,4 @@ by performing these steps:
 
 	`Refresh FNDB`
 
-That's it. No package sync/update trouble no more ...
+That's it. No package sync/update trouble no more!
