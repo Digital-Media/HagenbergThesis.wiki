@@ -40,6 +40,6 @@ by performing these steps:
 
 2. Run MikTeX -> Maintainance (Admin) -> MikTeX Settings (Admin) -> General
 
-	Refresh FNDB
+	`Refresh FNDB`
 
 That's it.
