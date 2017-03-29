@@ -8,8 +8,11 @@ don't refer to a variable `x` but use `$x$` instead!
  
 * Do not use `*` as the product (multiply) operator! Use `\cdot` instead.
 
-* Remember that **all** mathematical elements are part of the text, including displayed equations! 
+* **Avoid long names** for variables, constants and functions (as used in program code) &ndash; 
+use single-letter symbols if possible!
+
+* Remember that **all mathematical elements are part of the text**, including all displayed equations! 
 That is, equations are part of a sentence and punctuation marks (commas, full stops) must be placed appropriately inside
-equation as well.
+equation if necessary.
 
 * Never make **forward references** to equations that appear later in the text. If you still think you need one, the equation is probably in the wrong place.
