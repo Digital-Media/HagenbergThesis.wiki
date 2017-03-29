@@ -8,6 +8,6 @@
 
 ## Math Typesetting
 
-## Pro Hints
+## Misc
 
 * [Using a Single Package Folder (MikTeX)](Using-a-Single-Package-Folder-(MikTeX))
