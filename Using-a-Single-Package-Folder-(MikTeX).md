@@ -1,4 +1,4 @@
-If the **HagenbergThesis** LaTeX package is used for _multiple_ documents in different folders, it is cumbersome to keep them consistent and synchronized with the current repository version. This page describes how to install and maintain a SINGLE copy of the required Hagenberg style and class files in a central location on your machine. 
+If the **HagenbergThesis** LaTeX package is used for _multiple_ documents in different folders, it is cumbersome to keep them consistent and synchronized with the current repository version. This page describes how to **avoid multiple copies** of the Hagenberg style/class files by installing a **single set **of these files in a central location on your machine. 
 
 **Note** that the following instructions only apply to **MikTeX** and **Windows**, but it should be straightforward to set this up in other LaTeX/OS environments. Also, if you are working on a single document only, you should not bother about this setup at all.
 
