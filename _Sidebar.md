@@ -8,6 +8,6 @@
 
 ## Math Typesetting
 
-## LaTeX Installation
+## Pro Hints
 
 * [Using a Single Package Folder (MikTeX)](Using-a-Single-Package-Folder-(MikTeX))
