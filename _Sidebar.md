@@ -1,11 +1,11 @@
-# Bibliography
+## Bibliography
 
 * [Introduction](bibliography)
 
-## BibLaTeX Entry Types
+### BibLaTeX Entry Types
 
 * [@book](@book)
 
-# Math Typesetting
+## Math Typesetting
 
-# LaTeX Installation
+## LaTeX Installation
