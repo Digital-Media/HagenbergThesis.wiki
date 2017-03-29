@@ -34,7 +34,7 @@ folder.
 Whenever appropriate, you may update the local installation to the current release
 by performing these steps:
 
-1. To update (without recovering the deleted files) simply do:
+1. To update (without recovering the deleted files) simply go to `c:\localtexmf\tex\latex\hagenberg` and do:
 
 	`git pull`
 
