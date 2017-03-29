@@ -1,10 +1,14 @@
 Mathematical typesetting is one of the most striking advantages of using LaTeX in the first place
 and it is easy to create beautiful math elements in no time. Conversely, it is also easy to abuse
 these capabilities to produce unprofessional and/or odd-looking results. Here is a list of the most 
-frequent issues related to math typesetting:
+commonly observed issues related to math typesetting:
 
 * If you use a mathematical symbol in the main text, **always** typeset in in **math mode**, i.e.,
 don't refer to a variable `x` but use `$x$` instead!
+
+* Remember that **all mathematical elements are part of the text**, including all displayed equations! 
+That is, equations are part of a sentence and punctuation marks (commas, full stops) must be placed appropriately inside
+equation if necessary.
  
 * Do **not** use `*` as the product (multiply) operator &ndash; use `\cdot` instead!
 
@@ -13,9 +17,5 @@ use single-letter symbols if possible!
 
 * If multi-letter names cannot be avoided, use `\mathit{...}` or `\mathrm{...}` to group them.
 For example, write `$\mathrm{foo}( )$` and **not** just `$foo( )$`.
-
-* Remember that **all mathematical elements are part of the text**, including all displayed equations! 
-That is, equations are part of a sentence and punctuation marks (commas, full stops) must be placed appropriately inside
-equation if necessary.
 
 * Never make **forward references** to equations that appear later in the text. If you still think you need one, the equation is probably in the wrong place.
