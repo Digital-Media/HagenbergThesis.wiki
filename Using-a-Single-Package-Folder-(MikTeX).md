@@ -38,6 +38,6 @@ by performing these steps:
 
 	`git pull`
 
-2. Run MikTeX &rarr; Maintenance (Admin) &rarr; MikTeX Settings (Admin) &rarr; General  &rarr; Refresh FNDB
+2. Run MikTeX &rarr; Maintenance (Admin) &rarr; MikTeX Settings (Admin) &rarr; General  &rarr; **Refresh FNDB**
 
 That's it. No package sync/update trouble no more!
