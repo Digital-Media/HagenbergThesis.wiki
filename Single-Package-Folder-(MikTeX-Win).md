@@ -5,11 +5,11 @@ If the 'HagenbergThesis' LaTeX package is used for multiple documents in differe
 **Instructions:**
 1. Create a new folder `c:\localtexmf\tex\latex\`
 
-2. Inside this folder, clone the HagenbergThesis git repository:
+2. Inside this folder, clone the HagenbergThesis git repository to a new folder `hagenberg`:
 
 	`git clone --branch master --depth 1 https://github.com/Digital-Media/HagenbergThesis.git hagenberg`
 
-3. In folder `hagenberg\`: manually delete everything except
+3. In folder `hagenberg\`: manually **delete** everything **except**
 
 	`.git`, `*.cls`, `*.sty`
 
