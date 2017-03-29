@@ -42,4 +42,4 @@ by performing these steps:
 
 	`Refresh FNDB`
 
-That's it.
+That's it. No package sync/update trouble no more ...
