@@ -12,4 +12,4 @@
 
 ## Misc
 
-* [Using a Single Package Folder (MikTeX)](Using-a-Single-Package-Folder-(MikTeX))
+* [Using a single package folder (MikTeX)](Using-a-Single-Package-Folder-(MikTeX))
