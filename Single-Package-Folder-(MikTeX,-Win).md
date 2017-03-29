@@ -23,6 +23,10 @@ If the 'HagenbergThesis' LaTeX package is used for multiple documents in differe
 
 	Add.. `C:\localtexmf`
 
+In your local document folders, you can now delete all `*.cls`, `*.sty` files that are part of the
+HagenbergThesis package. LaTeX will search for the required class and style files in the `localtexmf`
+folder.
+
 ### Updating the local repo:
 
 Whenever appropriate, you may update the local installation to the current release
@@ -33,7 +37,6 @@ by performing these steps:
 	`git pull`
 
 2. Run MikTeX -> Maintainance (Admin) -> MikTeX Settings (Admin) -> General
-
-        Refresh FNDB
+	Refresh FNDB
 
 That's it.
