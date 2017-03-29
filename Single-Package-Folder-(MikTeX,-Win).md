@@ -9,19 +9,21 @@ If the **HagenbergThesis** LaTeX package is used for _multiple_ documents in dif
 
 2. Inside this folder, clone the HagenbergThesis git repository to a new folder `hagenberg`:
 
-`git clone --branch master --depth 1 https://github.com/Digital-Media/HagenbergThesis.git hagenberg`
+ 	`git clone --branch master --depth 1 https://github.com/Digital-Media/HagenbergThesis.git hagenberg`
 
 3. In folder `hagenberg`: manually **delete** everything **except**
 
-`.git`, `*.cls`, `*.sty`
+	`.git`, `*.cls`, `*.sty`
 
 4. Commit (**never push**) these changes locally:
 
-`git commit`
+	`git commit`
 	
 **NOTE:** Never push this repo!
 
-6. Notify MikTeX about the new package location by running MikTeX &rarr; Maintenance (Admin) &rarr; MikTeX Settings (Admin) &rarr; Roots &rarr; Add.. `C:\localtexmf`
+6. Notify MikTeX about the new package location by running 
+
+	MikTeX &rarr; Maintenance (Admin) &rarr; MikTeX Settings (Admin) &rarr; Roots &rarr; Add.. `C:\localtexmf`
 
 In your local document folders, you can now delete all `*.cls`, `*.sty` files that are part of the
 HagenbergThesis package. LaTeX will search for the required class and style files in the `localtexmf`
