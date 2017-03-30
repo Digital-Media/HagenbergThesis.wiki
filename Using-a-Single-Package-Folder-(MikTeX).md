@@ -7,7 +7,8 @@ If the **HagenbergThesis** LaTeX package is used for _multiple_ documents in dif
 ### Instructions:
 1. Create a new folder, e.g., `c:\localtexmf\tex\latex\`.
 
-2. Inside this folder, clone the HagenbergThesis git repository to a new folder `hagenberg`:
+2. Inside this folder, clone the HagenbergThesis git repository to a new folder `hagenberg`
+(e.g., using _GitBash_):
 
  	`git clone --branch master --depth 1 https://github.com/Digital-Media/HagenbergThesis.git hagenberg`
 
@@ -15,7 +16,7 @@ If the **HagenbergThesis** LaTeX package is used for _multiple_ documents in dif
 
 	`.git`, `*.cls`, `*.sty`
 
-4. Commit (**never push**) these changes locally:
+4. Commit (**do not push**) these changes locally:
 
 	`git commit`
 	
