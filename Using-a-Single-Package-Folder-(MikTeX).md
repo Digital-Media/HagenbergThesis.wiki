@@ -16,7 +16,7 @@ If the **HagenbergThesis** LaTeX package is used for _multiple_ documents in dif
 
 	`.git`, `*.cls`, `*.sty`
 
-4. Commit (**do not push**) these changes locally:
+4. Commit these changes locally (**do not push**):
 
 	`git commit`
 	
