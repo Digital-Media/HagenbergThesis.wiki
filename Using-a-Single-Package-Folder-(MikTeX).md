@@ -36,9 +36,9 @@ by performing these steps:
 
 1. To update (without restoring the deleted files) simply enter `c:\localtexmf\tex\latex\hagenberg` and do:
 
-	`git fetch --depth=1`
+	** `git fetch --depth=1`
 
-	`git merge`
+	** `git merge`
 
 2. Run MikTeX &rarr; Maintenance (Admin) &rarr; MikTeX Settings (Admin) &rarr; General  &rarr; **Refresh FNDB**
 
