@@ -1,5 +1,3 @@
-# @book
-
 Describes a standalone book (monograph) which was created by one or more authors and published by a publishing company.
 
 ## BibLaTeX Example
