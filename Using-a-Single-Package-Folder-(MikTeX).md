@@ -44,3 +44,7 @@ by performing these steps:
 2. Run MikTeX &rarr; Maintenance (Admin) &rarr; MikTeX Settings (Admin) &rarr; General  &rarr; **Refresh FNDB**
 
 That's it. No package sync/update trouble no more!
+
+### Update: 
+
+This approach should be **obsolete** soon, since the Hagenberg bundle is going to be available on CTAN.
