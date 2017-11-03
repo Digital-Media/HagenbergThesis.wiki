@@ -11,5 +11,3 @@
 * [Common MATH mistakes](Common-MATH-mistakes)
 
 ## Misc
-
-* [Using a single package folder (MikTeX)](Using-a-Single-Package-Folder-(MikTeX))
