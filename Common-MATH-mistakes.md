@@ -15,7 +15,7 @@ appropriately (i.e., *inside* the equation) if necessary. Try to "read through" 
 * **Avoid long names** for variables, constants and functions (as typically used in program code) &ndash; 
 instead, use single-letter symbols if possible!
 
-* If **multi-letter names** cannot be avoided, use `\mathit{...}` or `\mathrm{...}` to group them.
+* If **multi-letter names** cannot be avoided, use `\mathit{...}`, `\mathrm{...}` or `\operatorname{...}` to group them.
 For example, write `$\mathrm{foo}( )$` and **not** just `$foo( )$`.
 
 * When naming things, try to adhere to **common rules**. For example, `i,j,k,...` are typically used 
