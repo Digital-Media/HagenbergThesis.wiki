@@ -12,8 +12,8 @@ appropriately (i.e., *inside* the equation) if necessary. Try to "read through" 
  
 * Do **not** use `*` as the product (multiply) operator &ndash; use `\cdot` instead!
 
-* **Avoid long names** for variables, constants and functions (as used in program code) &ndash; 
-use single-letter symbols if possible!
+* **Avoid long names** for variables, constants and functions (as typically used in program code) &ndash; 
+instead, use single-letter symbols if possible!
 
 * If **multi-letter names** cannot be avoided, use `\mathit{...}` or `\mathrm{...}` to group them.
 For example, write `$\mathrm{foo}( )$` and **not** just `$foo( )$`.
