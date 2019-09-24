@@ -18,7 +18,7 @@ instead, use single-letter symbols if possible!
 * If **multi-letter names** cannot be avoided, use `\mathit{...}`, `\mathrm{...}` or `\operatorname{...}` to group them.
 For example, write `$\mathrm{foo}( )$` and **not** just `$foo( )$`.
 
-* When naming things, try to adhere to **common rules**. For example, `i,j,k,...` are typically used 
+* When *naming* things, try to adhere to **common rules**. For example, `i,j,k,...` are typically used 
 for integer quantities (counting variables), while `x,y,...` are used for continuous (real) values.
 
 * Never make **forward references** to equations that appear later in the text. If you still think you need one, the equation is probably in the wrong place.
