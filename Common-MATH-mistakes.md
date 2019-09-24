@@ -8,7 +8,7 @@ don't refer to a variable `x` but use `$x$` instead!
 
 * Remember that **all mathematical elements are part of the text**, including all displayed equations! 
 That is, every equations is part of a sentence and punctuation marks (commas, full stops) must be placed 
-appropriately (i.e., inside the equation) if necessary.
+appropriately (i.e., **inside** the equation) if necessary. Try to "read through" these parts of your text. 
  
 * Do **not** use `*` as the product (multiply) operator &ndash; use `\cdot` instead!
 
