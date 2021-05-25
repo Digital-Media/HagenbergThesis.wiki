@@ -1,13 +1,9 @@
-## Bibliography
+## Adding Additional Features
 
-* [Introduction](bibliography)
-
-### BibLaTeX Entry Types
-
-* [@book](@book)
+* [List of Figures](list-of-figures)
+* [List of Tables](list-of-tables)
+* [List of Acronyms](list-of-acronyms)
 
 ## Math Typesetting
 
 * [Common MATH mistakes](Common-MATH-mistakes)
-
-## Misc
