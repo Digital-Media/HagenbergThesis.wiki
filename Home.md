@@ -1,6 +1,6 @@
-<img style="float: right;" src="images/hgb-thesis-cover.png" width="300">
-
 # About Hagenberg Thesis
+
+<img style="float: right;" src="images/hgb-thesis-cover.png" width="300">
 
 The **Hagenberg Thesis Document Collection** is a collection of modern LaTeX classes, style files, and example documents for authoring **Bachelor, Master or Diploma theses** and related academic manuscripts in English and German. 
 Pre-configured English and German documents are available, easy to use even for LaTeX beginners, and compatible with LaTeX distributions for Windows, Mac OS, and Linux. The document classes are immediately usable and convenient to customize.
