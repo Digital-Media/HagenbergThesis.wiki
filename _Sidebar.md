@@ -1,8 +1,12 @@
+# Hagenberg Thesis
+
+* [Home](Home)
+
 ## Adding Additional Features
 
-* [List of Figures](list-of-figures)
-* [List of Tables](list-of-tables)
-* [List of Acronyms](list-of-acronyms)
+* [List of Figures](List-of-Figures)
+* [List of Tables](List-of-Tables)
+* [List of Acronyms](List-of-Acronyms)
 
 ## Math Typesetting
 
