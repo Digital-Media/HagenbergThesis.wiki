@@ -4,60 +4,17 @@ A *list of acronyms* identifies all the acronyms that are used in the current do
 
 ## How?
 
-To define acronyms and print a list of acronyms, the [`acro`](https://ctan.org/pkg/acro) package is recommended. It adds little overhead and does not require external tools such as `makeindex`.
+The [`acro`](https://ctan.org/pkg/acro) package is recommended to define abbreviations and print a list of acronyms. It adds little overhead and does not require external tools such as `makeindex`. The package has been wrapped and configured in `hgbacro.sty`to make it easier to use.
 
 ### Setup
 
-Include the package in your main document's preamble:
+If you are using one of the thesis templates using `hgbthesis.cls`, then `hgbacro.sty` is already included. To use it with `hgbarticle.cls` or `hgbreport.cls`, include the package in your main document's preamble:
 
 ```latex
-\usepackage{acro}
+\usepackage{hgbacro}
 ```
 
-Below, add the following lines to define a custom template that controls the display of the list of acronyms:
-
-```latex
-\NewAcroTemplate[list]{HgbDescription}{%
-\acroheading
-\acropreamble
-\begin{description}
-  \acronymsmapF{%
-    \item[\acrowrite{short}\acroifT{alt}{/\acrowrite{alt}}] ~ \newline
-      \acrowrite{list}%
-      \acroifanyT{foreign,extra}{ (}%
-      \acroifT{foreign}{\acrowrite{foreign}\acroifT{extra}{, }}%
-      \acroifT{extra}{\acrowrite{extra}}%
-      \acroifanyT{foreign,extra}{)}%
-      \dotfill%\acropagefill
-      \acropages
-        {\acrotranslate{page}\nobreakspace}
-        {\acrotranslate{pages}\nobreakspace}%
-    }
-    {\item\AcroRerun}
-\end{description}
-}
-```
-
-Then call the package's setup command to define basic behavior:
-
-```latex
-\acsetup{
-  first-style=long-short, % long-short|short-long|short|long|footnote
-  subsequent-style=short, % long-short|short-long|short|long|footnote
-  single=false, % set to "true" if an acronym that has only been used once should not be part of the list of acronyms
-  make-links=true, % set to "true" to link acronyms with their entry in the list of acronyms
-  list/display=used, % set to "all" to print all defined acronyms, no matter if they are referenced or not
-  list/template=HgbDescription, % output list of acronyms using the template above
-  list/heading=chapter*, % use chapter* as heading (default)
-  pages/display=all, % show page numbers in the list of acronyms (change to none to remove them)
-}
-```
-
-Finally, create a file called `acronyms.tex` and included it right after the setup:
-
-```latex
-\input{acronyms}
-```
+The package requires the acronyms to be defined in a file called `acronyms.tex`, which needs to be in the root directory of your document. This file is already present for the thesis templates and contains some examples. If you're writing an article or a report, you have to create it first.
 
 ### Defining Acronyms
 
@@ -90,13 +47,13 @@ Use `\DeclareAcronym` to create a new acronym. Every acronym needs at least a `s
 To use an acronym in your text, call the `\ac` command with the acronym identifier.
 
 ```latex
-The image format used was \ac{jpg}. [...] \ac{jpg} provides good image quality with a relatively small file size.
+The image format used was \ac{jpg}. [...] \ac{jpg} provides good image quality with relatively small file size.
 ```
 
 This will print the long version together with the short version in brackets for the first occurrence and only the short version for every subsequent usage in the text:
 
 ```
-The image format used was Joint Photographic Experts Group (JPEG or JPG). [...] JPEG provides good image quality with a relatively small file size.
+The image format used was Joint Photographic Experts Group (JPEG or JPG). [...] JPEG provides good image quality with relatively small file size.
 ```
 
 ### Printing the List of Acronyms
@@ -104,24 +61,23 @@ The image format used was Joint Photographic Experts Group (JPEG or JPG). [...] 
 To add a list of acronyms, add the following lines to the backmatter of your main document (e.g., `main.tex`):
 
 ```latex
-\addcontentsline{toc}{chapter}{\acrolistname}
-\printacronyms
+\PrintAcronyms
 ```
 
-The `\printacronyms` command creates the list of acronyms, whereas `\addcontentsline` places an entry for the list of acronyms in your table of contents.
-
-To print a list with only specific entries (e.g., only acronyms but no nomenclature), you can specify an optional parameter:
+To print a list with only specific entries (e.g., only acronyms but no nomenclature), you can specify an optional parameter that includes only entries with a tag called `acro`.
 
 ```latex
-\printacronyms[add=acro]
+\PrintAcronyms[include=acro]
 ```
+
+If you decide to print a list of acronyms, you can set `make-links=true` in `hgbacro.sty` to create PDF links from the acronyms to their description in the list of acronyms.
 
 ## Where?
 
 The list of acronyms is usually placed in the back of your document, after the last chapter or the appendices but before the bibliography. Add it after the command `\backmatter` to ensure that it is not treated as a regular chapter or an appendix in terms of chapter headings.
 
-Lists of acronyms are also sometimes found in the introduction or the state of the art section of your thesis.
+Lists of acronyms are also sometimes found in the introduction or the state of the art section of your thesis. In this case, you need to make some changes in `hgbacro.sty` since the list of acronyms is configured as a separate chapter and you will most likely only need a section or subsection in this case.
 
 ## Package Information
 
-All commands above are part of the [`acro`](https://ctan.org/pkg/acro) package. Refer to the package's manual for additional configuration options.
+`hgbacro.sty` solely uses commands from the [`acro`](https://ctan.org/pkg/acro) package. Refer to the package's manual for additional configuration options.
