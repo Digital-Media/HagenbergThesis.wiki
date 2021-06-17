@@ -4,23 +4,44 @@ A *list of acronyms* identifies all the acronyms that are used in the current do
 
 ## How?
 
-The [`acro`](https://ctan.org/pkg/acro) package is recommended to define abbreviations and print a list of acronyms. It adds little overhead and does not require external tools such as `makeindex`. The package has been wrapped and configured in `hgbacro.sty`to make it easier to use.
+The [`acro`](https://ctan.org/pkg/acro) package is recommended to define abbreviations and print a list of acronyms. It adds little overhead and does not require external tools such as `makeindex`.
 
 ### Setup
 
-If you are using one of the thesis templates using `hgbthesis.cls`, then `hgbacro.sty` is already included. To use it with `hgbarticle.cls` or `hgbreport.cls`, include the package in your main document's preamble:
+Include the package in your main document's preamble:
 
 ```latex
-\usepackage{hgbacro}
+\usepackage{acro}
 ```
 
-The package requires the acronyms to be defined in a file called `acronyms.tex`, which needs to be in the root directory of your document. This file is already present for the thesis templates and contains some examples. If you're writing an article or a report, you have to create it first.
+Then call the package's setup command to define basic behavior:
+
+```latex
+\acsetup{
+  first-style=long-short,    % long-short|short-long|short|long|footnote
+  subsequent-style=short,    % long-short|short-long|short|long|footnote
+  single=false,              % set to "true" if an acronym that has only been used once should not be part of the list of acronyms
+  make-links=false,          % set to "true" to link acronyms with their entry in the list of acronyms
+  list/display=used,         % set to "all" to print all defined acronyms, no matter if they are referenced or not
+  list/template=description, % use acro's description template
+  list/heading=chapter,      % use chapter as heading
+  pages/display=all          % show all pages where an acronym was used
+}
+```
+
+Finally, create a file called `acronyms.tex` and included it right after the setup:
+
+```latex
+\input{acronyms}
+```
 
 ### Defining Acronyms
 
 Now define your acronyms in `acronyms.tex` like this:
 
 ```latex
+% Acronyms (tagged "acro")
+
 \DeclareAcronym{jpg}{
   short=JPEG,
   long=Joint Photographic Experts Group,
@@ -38,22 +59,42 @@ Now define your acronyms in `acronyms.tex` like this:
   long-indefinite=an,
   tag=acro
 }
+
+% Nomenclature (tagged "nomencl")
+
+\DeclareAcronym{pi}{
+  short=\ensuremath{\pi},
+  long=The ratio of a circle's circumference to its diameter,
+  sort=pi,
+  first-style=short,
+  tag=nomencl
+}
+
+\DeclareAcronym{c}{
+  short=\ensuremath{c},
+  long=The speed of light in vacuum,
+  sort=c,
+  first-style=short,
+  tag=nomencl
+}
 ```
 
 Use `\DeclareAcronym` to create a new acronym. Every acronym needs at least a `short` and a `long` entry. `alt` allows you to specify alternative spellings. `foreign` defines the long version in a different language which can be specified by `foreign-babel`. Use `tag` to tag your acronyms. You can later use this to print multiple lists of acronyms that only contain specific tags.
+
+If you define nomenclature (mathematical symbols), it makes sense to use `first-style=short` so that the short version (the symbol) is always used in the running text.
 
 ### Using Acronyms
 
 To use an acronym in your text, call the `\ac` command with the acronym identifier.
 
 ```latex
-The image format used was \ac{jpg}. [...] \ac{jpg} provides good image quality with relatively small file size.
+The image format used was \ac{jpg}. [...] \ac{jpg} provides good image quality with a relatively small file size.
 ```
 
 This will print the long version together with the short version in brackets for the first occurrence and only the short version for every subsequent usage in the text:
 
 ```
-The image format used was Joint Photographic Experts Group (JPEG or JPG). [...] JPEG provides good image quality with relatively small file size.
+The image format used was Joint Photographic Experts Group (JPEG or JPG). [...] JPEG provides good image quality with a relatively small file size.
 ```
 
 ### Printing the List of Acronyms
@@ -61,23 +102,24 @@ The image format used was Joint Photographic Experts Group (JPEG or JPG). [...] 
 To add a list of acronyms, add the following lines to the backmatter of your main document (e.g., `main.tex`):
 
 ```latex
-\PrintAcronyms
+\printacronyms
 ```
 
-To print a list with only specific entries (e.g., only acronyms but no nomenclature), you can specify an optional parameter that includes only entries with a tag called `acro`.
+To print a list with only specific entries (e.g., only acronyms tagged with `acro` but not  the nomenclature tagged with `nomencl`), you can specify an optional parameter:
 
 ```latex
-\PrintAcronyms[include=acro]
+\printacronyms[include=acro]
 ```
 
-If you decide to print a list of acronyms, you can set `make-links=true` in `hgbacro.sty` to create PDF links from the acronyms to their description in the list of acronyms.
+Printing a list of acronyms is optional. If you simply want the functionality to typeset acronyms consistently throughout your document, you do not necessarily need a list. If you decide to print it, though, you can set `make-links=true` in the `\acsetup` command to create PDF links from the acronyms to their description in the list of acronyms.
 
 ## Where?
 
 The list of acronyms is usually placed in the back of your document, after the last chapter or the appendices but before the bibliography. Add it after the command `\backmatter` to ensure that it is not treated as a regular chapter or an appendix in terms of chapter headings.
 
-Lists of acronyms are also sometimes found in the introduction or the state of the art section of your thesis. In this case, you need to make some changes in `hgbacro.sty` since the list of acronyms is configured as a separate chapter and you will most likely only need a section or subsection in this case.
+Lists of acronyms are also sometimes found in the introduction or the state of the art section of your thesis. In this case, you need to change `list/heading=chapter` in the `\acsetup` command to `section` (if you want it to create a section heading) or `none` (if you want to create the list in an existing section of your text).
 
 ## Package Information
 
-`hgbacro.sty` solely uses commands from the [`acro`](https://ctan.org/pkg/acro) package. Refer to the package's manual for additional configuration options.
+All commands above are part of the [`acro`](https://ctan.org/pkg/acro) package. Refer to the package's manual for additional configuration options.
+
