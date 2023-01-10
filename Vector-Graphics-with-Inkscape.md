@@ -6,9 +6,9 @@ An interesting option is automatically replacing text within the graphic with La
 
 ## How?
 
-Download and Install the latest version of [Inkscape](https://inkscape.org/) and generate your desired image.
+Download and install the latest version of [Inkscape](https://inkscape.org/) and generate your desired image.
 
-The original Inkscape graphic, e.g., `inkscape-template.svg` contains text that LaTeX should replace.
+The original Inkscape graphic, e.g., `inkscape-template.svg` contains text that LaTeX should replace, such as mathematical expressions.
 
 | <img src="images/inkscape-original.png" alt="The original Inkscape image with text that is to be replaced." width="600"> |
 | :----------------------------------------------------------: |
@@ -33,7 +33,7 @@ Finally, include the image in your document with `\input{images/inkscape-templat
 
 ## Where?
 
-Replaced images will occur in your regular chapter documents. Place the two files exported by Inkscape in your `images` folder or create a separate directory if you expect many such files. The original SVG file is not needed.
+Replaced images will occur in your regular chapter documents. Place the two files exported by Inkscape in your `images` folder or create a separate directory if you expect many such files. The original SVG file is not needed when generating the LaTeX document.
 
 ## Package Information
 
