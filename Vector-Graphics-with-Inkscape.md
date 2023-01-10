@@ -1,10 +1,26 @@
-With [Inkscape](https://inkscape.org/) it is possible to create vector graphics very simply. The basic format of Inkscape is SVG, but after exporting to PDF, such graphics can be created as usual with Inkscape's basic format is SVG, but after exporting as PDF, such graphics can be inserted into LaTeX as usual with `\includegraphics[..]{..}`.
+[Inkscape](https://inkscape.org/) is a good and free alternative for creating vector graphics. Inkscape's default format is SVG, but after exporting to PDF, such pictures can be inserted into LaTeX the usual way with `\includegraphics[..]{..}`.
 
-An interesting option is automatically replacing text within the graphic with LaTeX. This way, in the finished graphic, the same fonts as in the body text and replace mathematical elements are replaced accordingly. The images below show an example of this:
+An interesting option is automatically replacing text within the graphic with LaTeX. This way, the same fonts as in the body text and replaced mathematical elements are used in the finished graphic. The images below show an example of this.
 
-* The original Inkscape graphic `images/inkscape-template.svg` contains texts which should be replaced by LaTeX afterwards.
-* With the help of _Save a Copy..._ (as PDF) in Inkscape and the settings as in the third image the following two files are created
-  * `inkscape-template.pdf`: a PDF file of the graphic without texts, 
-  * `inkscape-template.pdf_tex`: a LaTeX file with all relevant information.
+The original Inkscape graphic, e.g., `inkscape-template.svg` contains texts that LaTeX, in the process, should replace.
 
-Finally, the inclusion of the graphic in the document is done with `\input{images/inkscape-template.pdf_tex}` with the result shown in the third image.
+| <img src="images/inkscape-original.png" alt="The original Inkscape image with text that is to be replaced." width="800"> |
+| :----------------------------------------------------------: |
+| **`inkscape-template.svg`: The original image created in Inkscape. The font and mathematical expressions will be replaced later.** |
+
+To export a file that can be included in LaTeX, call_Save a Copy..._ (as PDF) in Inkscape and use the following settings:
+
+| <img src="images/inkscape-pdf-save-screenshot.png" alt="The settings for exporting a PDF file in Inkscape." width="300"> |
+| :----------------------------------------------------------: |
+|    **The settings for exporting a PDF file in Inkscape.**    |
+
+This generates the following two files:
+
+* `inkscape-template.pdf`: a PDF file of the graphic without text, 
+* `inkscape-template.pdf_tex`: a LaTeX file with all relevant information.
+
+Finally, include the image in your document with `\input{inkscape-template.pdf_tex}`. This will produce the following result:
+
+| <img src="images/inkscape-replaced.png" alt="The image as rendered in LaTeX." width="800"> |
+| :----------------------------------------------------------: |
+|   **The final image as displayed in the LaTeX document.**    |
