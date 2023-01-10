@@ -8,7 +8,7 @@ An interesting option is automatically replacing text within the graphic with La
 
 Download and install the latest version of [Inkscape](https://inkscape.org/) and generate your desired image.
 
-The original Inkscape graphic, e.g., `inkscape-template.svg` contains text that LaTeX should replace, such as mathematical expressions.
+The original Inkscape graphic, e.g., `inkscape-template.svg`, contains text that LaTeX should replace, such as mathematical expressions.
 
 | <img src="images/inkscape-original.png" alt="The original Inkscape image with text that is to be replaced." width="600"> |
 | :----------------------------------------------------------: |
