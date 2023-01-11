@@ -73,6 +73,8 @@ See the provided Overleaf example below to see these commands in action.
 
 ## Where?
 
+SVG images will occur in your regular chapter documents. Place your SVG files in your `images` folder.
+
 ## Package Information
 
 ## Supplemental Materials
