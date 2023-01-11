@@ -1,10 +1,10 @@
 ## What?
 
-*Scalable Vector Graphics (SVG)* is a common vector graphics format. While it can be converted to PDF using a vector graphics program, including SVG files directly is also a viable option.
+*Scalable Vector Graphics (SVG)* is a standard vector graphics format. While it can be converted to PDF using a vector graphics program, including SVG files directly is also a viable option.
 
 ## How?
 
-First and foremost, the [`svg`](https://ctan.org/pkg/svg) package is required. When using [Overleaf](https://www.overleaf.com/) this is all that is required. For a local setup, the free vector graphics editor [Inkscape](https://inkscape.org/) must also be installed. Its command-line interface provides the tools to split an SVG file into a text component which can then be rendered by LaTeX.
+First and foremost, the [`svg`](https://ctan.org/pkg/svg) package is required. When using [Overleaf](https://www.overleaf.com/), this is all that is required. For a local setup, the free vector graphics editor [Inkscape](https://inkscape.org/) must also be installed. Its command-line interface provides the tools to split an SVG file into a text component that LaTeX can render.
 
 ### Setup
 
@@ -16,9 +16,9 @@ Include the package in your main document's preamble:
 
 When using a local LaTeX setup, also install Inkscape. It is available for all common operating systems. Use the latest stable version.
 
-Finally, in order for `pdflatex` to call Inkscape commands, the `--shellescape` flag must be set in your build command.
+Finally, for `pdflatex` to call Inkscape commands, the `--shell-escape` flag must be set in your build command.
 
-In [TeXstudio](https://texstudio.org/), go to "Options - Configure TeXstudio" (Windows) or "TeXstudio - Preferences" (Mac OS), then select "Commmands" and edit the command for `PdfLaTeX` to the following:
+In [TeXstudio](https://texstudio.org/), go to "Options - Configure TeXstudio" (Windows) or "TeXstudio - Preferences" (Mac OS), then select "Commands" and edit the command for `PdfLaTeX` to the following:
 
 Windows:
 
@@ -36,7 +36,7 @@ pdflatex -synctex=1 -interaction=nonstopmode --shell-escape %.tex
 
 ### Including SVG Images
 
-To include an SVG image, place it in the `images` folder and use the `\includesvg[..]{..}` command to include the file. Use a `figure` environment to make the image float. The following snippet includes the SVG file `Variable_Resistor.svg` and scales it to 50% of the text width. The image contains no text.
+Place an SVG image in the `images` folder and use the `\includesvg[..]{..}` command to include the file. Use a `figure` environment to make the image float. The following snippet includes the SVG file `Variable_Resistor.svg` and scales it to 50% of the text width. The image contains no text.
 
 ```latex
 \begin{figure}
@@ -47,7 +47,7 @@ To include an SVG image, place it in the `images` folder and use the `\includesv
 \end{figure}
 ```
 
-When the SVG image includes text, `svg` can either have LaTeX render the text or display it "as is" in the file. This behavior is controlled by the parameter `inkscapelatex`, which is `true` by default. Therefore it must not be added if the text should be replaced. The image `SVG-Unschaerfe-Filter.svg` contains text which is automatically replaced by LaTex.
+When the SVG image includes text, `svg` can either have LaTeX render the text or display it "as is" in the file. This behavior is controlled by the parameter `inkscapelatex`, which is `true` by default. Therefore it must not be added if the text should be replaced. The image `SVG-Unschaerfe-Filter.svg` contains text that LaTeX automatically replaces.
 
 ```latex
 \begin{figure}
@@ -58,7 +58,7 @@ When the SVG image includes text, `svg` can either have LaTeX render the text or
 \end{figure}
 ```
 
-The deactivate text replacement, add `inkscapelatex=false` to the options of the `\includesvg` command:
+To deactivate text replacement, add `inkscapelatex=false` to the options of the `\includesvg` command:
 
 ```latex
 \begin{figure}
