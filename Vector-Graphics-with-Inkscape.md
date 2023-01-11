@@ -20,7 +20,7 @@ To export a file that can be included in LaTeX, call *Save a Copy...* (as PDF) i
 | :----------------------------------------------------------: |
 |    **The settings for exporting a PDF file in Inkscape.**    |
 
-This generates the following two files:
+This generates the following two files (note that _both_ files are required):
 
 * `inkscape-template.pdf`: a PDF file of the graphic without text, 
 * `inkscape-template.pdf_tex`: a LaTeX file with all relevant information.
