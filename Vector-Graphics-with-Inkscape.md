@@ -38,6 +38,7 @@ Replaced images will occur in your regular chapter documents. Place the two file
 ## Package Information
 
 Creating images with Inkscape does not require any additional LaTeX packages.
+More details can be found in [this document](http://mirrors.ctan.org/info/svg-inkscape/InkscapePDFLaTeX.pdf).
 
 ## Supplemental Materials
 
