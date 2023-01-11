@@ -38,3 +38,7 @@ Replaced images will occur in your regular chapter documents. Place the two file
 ## Package Information
 
 Creating images with Inkscape does not require any additional LaTeX packages.
+
+## Supplemental Materials
+
+Try out this feature in a sample document on Overleaf: <https://www.overleaf.com/read/gvctwpcyrfpm>
