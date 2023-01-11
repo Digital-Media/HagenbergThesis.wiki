@@ -12,7 +12,7 @@ The original Inkscape graphic, e.g., `inkscape-template.svg`, contains text that
 
 | <img src="images/inkscape-original.png" alt="The original Inkscape image with text that is to be replaced." width="600"> |
 | :----------------------------------------------------------: |
-| **`inkscape-template.svg`: The original image created in Inkscape. The font and mathematical expressions will be replaced later.** |
+| **The original image created in Inkscape. The font and mathematical expressions will be replaced later.** |
 
 To export a file that can be included in LaTeX, call *Save a Copy...* (as PDF) in Inkscape and use the following settings:
 
