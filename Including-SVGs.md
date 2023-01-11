@@ -47,7 +47,7 @@ To include an SVG image, place it in the `images` folder and use the `\includesv
 \end{figure}
 ```
 
-When the SVG image includes text, `svg` can either have LaTeX render the text or display it "as is" in the file. This behavior is controlled by the parameter `inkscapelatex`, which is `true` by default. Therefore it must not be added if the text should be replaced. The following image contains text which is automatically replaced by LaTex.
+When the SVG image includes text, `svg` can either have LaTeX render the text or display it "as is" in the file. This behavior is controlled by the parameter `inkscapelatex`, which is `true` by default. Therefore it must not be added if the text should be replaced. The image `SVG-Unschaerfe-Filter.svg` contains text which is automatically replaced by LaTex.
 
 ```latex
 \begin{figure}
@@ -76,6 +76,8 @@ See the provided Overleaf example below to see these commands in action.
 SVG images will occur in your regular chapter documents. Place your SVG files in your `images` folder.
 
 ## Package Information
+
+All commands above are part of the [svg](https://ctan.org/pkg/svg) package. Refer to the package's manual for additional configuration options.
 
 ## Supplemental Materials
 
