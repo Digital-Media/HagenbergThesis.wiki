@@ -2,7 +2,7 @@
 
 [*Inkscape*](https://inkscape.org/) is a good and free alternative for creating vector graphics. Inkscape's default format is SVG, but after exporting to PDF, such pictures can be inserted into LaTeX the usual way with `\includegraphics[..]{..}`.
 
-An interesting option is automatically replacing text within the graphic with LaTeX. This way, the same fonts as in the body text and replaced mathematical elements are used in the finished graphic.
+An interesting option is automatically replacing text within the graphic with LaTeX. This way, the **same (TeX) fonts** as in the body text and replaced **mathematical elements** are used in the finished graphic.
 
 ## How?
 
