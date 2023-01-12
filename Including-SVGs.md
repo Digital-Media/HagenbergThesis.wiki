@@ -4,7 +4,7 @@
 
 ## How?
 
-First and foremost, the [`svg`](https://ctan.org/pkg/svg) package is required. When using [Overleaf](https://www.overleaf.com/), this is all that is required. For a local setup, the free vector graphics editor [Inkscape](https://inkscape.org/) must also be installed. Its command-line interface provides the tools to split an SVG file into a text component that LaTeX can render.
+First and foremost, the [`svg`](https://ctan.org/pkg/svg) package is required. This is all that is needed when using [Overleaf](https://www.overleaf.com/). For a local setup, the free vector graphics editor [Inkscape](https://inkscape.org/) must also be installed. Its command-line interface provides the tools to split an SVG file into a text component that LaTeX can render.
 
 ### Setup
 
@@ -42,7 +42,7 @@ Place an SVG image in the `images` folder and use the `\includesvg[..]{..}` comm
 \begin{figure}
     \centering
     \includesvg[width=0.5\textwidth]{Variable_Resistor.svg}
-    \caption{This SVG image of a variable resistor contains no text. No special options are needed. Image source: \cite{Resistor}.}
+    \caption{This SVG image of a variable resistor contains no text. No special options are needed.}
     \label{fig:resistor}
 \end{figure}
 ```
