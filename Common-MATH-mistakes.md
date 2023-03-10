@@ -9,7 +9,7 @@ commonly observed mistakes related to math typesetting:
 
 * **Avoid long names** for variables, constants and functions (as typically used in program code) &ndash; instead, use single-letter symbols if possible!
 
-* If **multi-letter names** cannot be avoided, use `\mathit{...}`, `\mathrm{...}` or `\operatorname{...}` to group them. For example, write `$\mathrm{foo}( )$` and **not** just `$foo( )$`.
+* If **multi-letter names** cannot be avoided, use `\mathit{...}`, `\mathrm{...}` or `\operatorname{...}` to group them. For example, write `$\mathrm{foo}(x)$` and **not** just `$foo(x)$`.
 
 * When *naming* things, try to adhere to **common rules**. For example, `i,j,k,...` are typically used for integer quantities (counting variables), while `x,y,...` are used for continuous (real) values.
 
