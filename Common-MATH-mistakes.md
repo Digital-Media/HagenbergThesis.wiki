@@ -3,7 +3,7 @@ commonly observed mistakes related to math typesetting:
 
 * If you use a mathematical symbol in the main text, **always** put it in **math mode**, i.e., don't refer to a variable `x` but use `$x$` instead!
 
-* Remember that **all mathematical elements are part of the text**, including all displayed equations! Thus every equation is part of a sentence and punctuation marks (commas, full stops) must be placed accordingly if necessary, i.e., *inside* the equation. Try to "read through" these parts of your text.
+* Remember that **all mathematical elements are part of the text**, including all displayed equations! Thus every equation is part of a sentence and punctuation marks (commas, full stops) must be placed accordingly, i.e., *inside* the equation. Try to "read through" these parts of your text.
  
 * Do **not** use `*` as the product (multiply) operator &ndash; use `\cdot` instead!
 
