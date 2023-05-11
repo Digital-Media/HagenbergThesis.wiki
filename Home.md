@@ -8,7 +8,7 @@ Pre-configured English and German documents are available, easy to use even for 
 
 ## How to Start
 
-The main document '[**HgbThesisTutorial**](https://github.com/Digital-Media/HagenbergThesis/raw/main/documents/HgbThesisTutorial/main.pdf)' serves both as a **template** and **tutorial** for authoring a Bachelor, Master or Diploma thesis with LaTeX.
+The main document '[**HgbThesisTutorialEN**](https://github.com/Digital-Media/HagenbergThesis/raw/main/documents/HgbThesisTutorialEN/main.pdf)' serves both as a **template** and **tutorial** for authoring a Bachelor, Master or Diploma thesis with LaTeX.
 
 Developed initially as an internal standard at the Upper Austria University of Applied Sciences in Hagenberg, this setup has become popular at several other (primarily German-speaking) institutions over the last few years.
 
